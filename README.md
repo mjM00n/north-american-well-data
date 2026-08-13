@@ -1,12 +1,12 @@
 # North American Well Data
 
-A beginner-friendly but production-minded Python project for collecting and
-organizing public North American oil and gas well data.
+I'm working on collecting open source well data using Python. The idea behind the project is collecting and
+organizing public North American oil and gas well data to potentially use for modelling and market analysis in the future.
 
-## Current milestone: Alberta foundation
+## Current Objective: Alberta data collection
 
-Version 0.3 intentionally focuses on three free Alberta Energy Regulator (AER)
-bulk datasets:
+I am starting off trying to collect and clean Alberta Energy Regulator (AER)
+bulk datasets such as:
 
 | Source ID | Purpose |
 |---|---|
@@ -14,7 +14,7 @@ bulk datasets:
 | `aer_well_casing_failures` | Reported casing-failure events |
 | `aer_vent_flow_gas_migration` | Reported surface casing vent-flow and gas-migration events |
 
-The General Well Data Tableau connector from version 0.2 remains in the codebase
+I may eventually try a General Well Data Tableau connector and have some code written for it
 but is parked for now and is not used by the workflow below.
 
 ## Repository structure
@@ -55,13 +55,8 @@ If PowerShell allows script activation:
 
 ```powershell
 .\.venv\Scripts\Activate.ps1
-```
-
-If your company computer blocks PowerShell scripts, you can use Command Prompt
-and run:
-
-```cmd
-.venv\Scripts\activate.bat
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned
+.venv\Scripts\Activate.ps1
 ```
 
 Or use the virtual-environment Python directly without activation.
@@ -88,7 +83,7 @@ well-data download aer_well_casing_failures
 well-data download aer_vent_flow_gas_migration
 ```
 
-Or, because these are the currently enabled bulk sources:
+Or
 
 ```powershell
 well-data download all
