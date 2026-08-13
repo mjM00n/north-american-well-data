@@ -15,7 +15,7 @@ bulk datasets such as:
 | `aer_vent_flow_gas_migration` | Reported surface casing vent-flow and gas-migration events |
 
 I may eventually try a General Well Data Tableau connector and have some code written for it
-but is parked for now and is not used by the workflow below.
+but it's parked for now and is not used by the workflow below.
 
 ## Repository structure
 
@@ -75,7 +75,7 @@ pytest
 well-data sources
 ```
 
-## 3. Download the three Alberta datasets
+## 3. Download AER datasets
 
 ```powershell
 well-data download aer_well_licence_inventory
@@ -187,7 +187,7 @@ before beginning analysis.
 
 The raw files are evidence of exactly what the regulator published at a point
 in time. The processed layer handles generic file cleanup without changing the
-meaning of source fields. The curated layer contains our research decisions,
+meaning of source fields. The curated layer contains decisions on data governance,
 such as how an AER licence number is standardized and how dates are interpreted.
 
 Keeping these stages separate lets us change our cleaning logic later without
