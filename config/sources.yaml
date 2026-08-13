@@ -1,0 +1,57 @@
+sources:
+  - source_id: aer_well_licence_inventory
+    name: Alberta AER Well Licence Inventory
+    publisher: Alberta Energy Regulator
+    jurisdiction: CA-AB
+    landing_page: https://www.aer.ca/data-and-performance-reports/activity-and-data/licence-reports
+    download_url: "https://www2.aer.ca/t/Production/views/COM-WellLicenceAllList/WellLicenceAllAB.csv"
+    format: csv
+    filename: aer_well_licence_inventory.csv
+    enabled: true
+    expected_update_frequency: daily
+    description: Daily inventory of all Alberta well licences; use as the broad well index.
+    data_terms_note: Review and record the AER terms before redistributing downloaded data.
+
+  - source_id: aer_well_casing_failures
+    name: Alberta AER Well Casing Failures
+    publisher: Alberta Energy Regulator
+    jurisdiction: CA-AB
+    landing_page: https://www.aer.ca/data-and-performance-reports/activity-and-data/lists-and-activities/general-well-data
+    download_url: "https://www2.aer.ca/t/Production/views/COM-WellCasingFailureReport/WellCasingFailureReport.csv?:showVizHome=no"
+    format: csv
+    filename: aer_well_casing_failures.csv
+    enabled: true
+    expected_update_frequency: daily
+    description: Reported casing failures for Alberta wells.
+    data_terms_note: Review and record the AER terms before redistributing downloaded data.
+
+  - source_id: aer_vent_flow_gas_migration
+    name: Alberta AER Vent Flow and Gas Migration
+    publisher: Alberta Energy Regulator
+    jurisdiction: CA-AB
+    landing_page: https://www.aer.ca/data-and-performance-reports/activity-and-data/lists-and-activities/general-well-data
+    download_url: "https://www2.aer.ca/t/Production/views/COM-VentFlowGasMigrationReport/VentFlowGasMigrationReport.csv?:showVizHome=no"
+    format: csv
+    filename: aer_vent_flow_gas_migration.csv
+    enabled: true
+    expected_update_frequency: daily
+    description: Reported surface casing vent flow and gas migration for Alberta wells.
+    data_terms_note: Review and record the AER terms before redistributing downloaded data.
+
+  - source_id: aer_general_well_data
+    name: Alberta AER General Well Data Lookup
+    publisher: Alberta Energy Regulator
+    jurisdiction: CA-AB
+    landing_page: https://www.aer.ca/data-and-performance-reports/activity-and-data/lists-and-activities/general-well-data
+    download_url: "https://www2.aer.ca/t/Production/views/PRD_0100_General_Well_Identifier_Search/WellIdentifierSearch.csv"
+    format: csv
+    filename: aer_general_well_data.csv
+    enabled: false
+    download_method: tableau_csv_query
+    expected_update_frequency: daily
+    description: On-demand General Well Data lookup for specified UWIs or licence numbers.
+    query_fields:
+      well_identifier: Well Identifier
+      historical_well_identifier: Historical Well Identifier
+      licence_number: Well Licence Number
+    data_terms_note: Use for targeted self-service lookups. Do not treat this as a bulk All-Alberta endpoint.
