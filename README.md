@@ -182,20 +182,3 @@ data/curated/alberta/join_quality.json
 ```
 
 before beginning analysis.
-
-## Why raw, processed, and curated are separate
-
-The raw files are evidence of exactly what the regulator published at a point
-in time. The processed layer handles generic file cleanup without changing the
-meaning of source fields. The curated layer contains decisions on data governance,
-such as how an AER licence number is standardized and how dates are interpreted.
-
-Keeping these stages separate lets us change our cleaning logic later without
-redownloading or silently rewriting the source data.
-
-## Data and Git
-
-Downloaded and generated regulator data are ignored by Git. Commit source code,
-configuration, documentation, and small synthetic test fixtures; do not commit
-the regulator datasets themselves unless their redistribution terms have been
-reviewed.
